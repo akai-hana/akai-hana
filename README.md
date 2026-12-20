@@ -38,10 +38,14 @@ _Projects that I build partly for necessity, and mostly for fun._
    > It ships several QoL config settings, like window auto-pause on fullscreen, compositor auto-killing/respawning, etc.
 - [**shirolyzer**](https://github.com/akai-hana/shirolyzer): Alternate keyboard layout analyzer and generator.
    > Determines the most efficient character distribution under defined sets of parameters and conditions.
-- [**minecraft-bedrock-finder**](https://github.com/akai-hana/minecraft-bedrock-finder): Minecraft bedrock pattern finder, written in Rust.
+- [**minecraft-bedrock-finder**](https://github.com/akai-hana/minecraft-bedrock-finder): Nonlinear camera projections for real-time graphics
    > Anarchy Minecraft utility tool that searches a world's seed spiraling outwards from a given coordinate, until it finds the bedrock pattern specified (which acts like a fingerprint pattern).
    >
    > Includes a friendly GUI to configure and compute.
+- [**veduta**](https://github.com/akai-hana/veduta): Small C99 library for nonlinear camera projections in real-time graphics.
+   > Allows games/renderers to switch seamlessly between different camera projection lenses: rectilinear, Panini, stereographic, Mercator, and equirectangular, with smooth blending between any two (and potential support for other projection types).
+   >
+   > Developed as part of a game I'm developing in Zig, using Raylib (private source code), to allow more usable high player FOVs. <!-- maybe add a link to a youtube video later -->
 
 ---
 
@@ -62,7 +66,7 @@ _Projects that I develop to learn about the areas of software that interest me._
 
 - **`Systems programming`**
    - [**leash**](https://github.com/akai-hana/leash): Linux shell re-implementation to learn about systems programming. `(ONGOING!)`
-      > Recreating all (most?) commands in coreutils from scratch.
+      > Process lifecycle, file descriptors, pipes, I/O redirection...
    - ~~[leash-rs](https://github.com/akai-hana/leash-rs)~~ `(TODO!)`
       > (might not do it after all? i'm feeling pretty comfortable writing the original leash in c. a rust rewrite might be pointless for this project specifically.)
 
